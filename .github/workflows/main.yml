@@ -1,5 +1,5 @@
 
-name: BookAPI CI Pipeline
+name: BookAPI CI/CD Pipeline
 
 on:
   push:
@@ -21,3 +21,9 @@ jobs:
 
       - name: Check PHP syntax
         run: php -l index.php
+
+      - name: Deploy to Render
+        if: success()
+        run: curl -X POST "$RENDER_DEPLOY_HOOK_URL"
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
