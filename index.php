@@ -6,7 +6,7 @@ header("Content-Type: application/json");
 $books = [
     [
         "id" => 1,
-        "title" => "The Little Prince",
+        "title" => "The Little Prince - Updated",
         "author" => "Antoine de Saint-Exupery",
         "year" => 1943
     ],
