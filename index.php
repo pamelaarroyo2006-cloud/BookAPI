@@ -1,7 +1,6 @@
-
 <?php
 
-header("Content-Type: application/json");
+header("Content-Type: application/json; charset=UTF-8");
 
 $books = [
     [
@@ -25,5 +24,3 @@ $books = [
 ];
 
 echo json_encode($books, JSON_PRETTY_PRINT);
-
-?>
